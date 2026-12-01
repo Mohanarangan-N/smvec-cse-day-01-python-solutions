@@ -1,4 +1,4 @@
-s# Day 1 — Python Solutions
+# Day 1 — Python Solutions
 
 Solutions for the challenges in the [SMVEC CSE Day 01 HackerRank contest](https://www.hackerrank.com/contests/smvec-cse-02-day-01/challenges).
 
