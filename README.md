@@ -1,5 +1,8 @@
-# SMVEC CSE Day 01
+# SMVEC CSE Python Solutions
 
-Python solutions for the contest are in the [Day-1 folder](Day-1/README.md).
+Python solutions for the HackerRank contests:
 
-Contest: [HackerRank](https://www.hackerrank.com/contests/smvec-cse-02-day-01/challenges).
+- [Day 1 solutions](Day-1/README.md) — Rank 5, 70.00 points ([leaderboard](https://www.hackerrank.com/contests/smvec-cse-02-day-01/leaderboard))
+- [Day 2 solutions](Day-2/README.md) — Rank 3, 140.00 points ([leaderboard](https://www.hackerrank.com/contests/smvec-cse-02-day-02/leaderboard))
+
+HackerRank handle: `mohanarangan1112`.
