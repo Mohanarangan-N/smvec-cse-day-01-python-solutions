@@ -14,3 +14,8 @@ Solutions for the challenges in the [SMVEC CSE Day 01 HackerRank contest](https:
 | 08 | Sqrt root value of two data | [08_sqrt_root_value_of_two_data.py](08_sqrt_root_value_of_two_data.py) |
 
 Each file is a standalone Python 3 solution and reads input from standard input.
+
+## Contest achievement
+
+HackerRank leaderboard snapshot: **Rank 5**, **70.00 points** for `mohanarangan1112`.
+See the [Day 1 leaderboard](https://www.hackerrank.com/contests/smvec-cse-02-day-01/leaderboard).
